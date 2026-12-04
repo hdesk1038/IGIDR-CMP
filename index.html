@@ -639,261 +639,136 @@
     <script>
         // Menu data
          const weeklyMenu = {
-            "Monday": {
-                breakfastItems: [
-                    { name: "Kanda Poha", img: "https://www.indianhealthyrecipes.com/wp-content/uploads/2020/01/poha.jpg" },
-                    { name: "Medu vada", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa7QWWaCRxmkSi8HqQJGh9gMEoEuxh9AISMTsBfRpKPEMpOomiuOYR_C6Q&s=10" }
-                ],
+    "Monday": {
+        breakfastItems: [
+            {name:"Kanda Poha",img:"https://www.indianhealthyrecipes.com/wp-content/uploads/2020/01/poha.jpg"},
+            {name:"Medu Vada",img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa7QWWaCRxmkSi8HqQJGh9gMEoEuxh9AISMTsBfRpKPEMpOomiuOYR_C6Q&s=10"}
+        ],
+        snacksItems: [
+            {name:"Samosa",img:"https://www.funfoodfrolic.com/wp-content/uploads/2013/11/Moong-Dal-Samosa-2.jpg"}
+        ],
+        lunch: [
+            "Paneer Butter Masala","Veg Tawa Dry","Dal Fry","Chapati",
+            "Jeera Rice","Salad","Roasted Papad","Curd","Butter Chicken"
+        ],
+        dinner: [
+            "Soyabean Aloo Gravy","Matar Gobi Dry","Chapati","Masoor Dal",
+            "Steamed Rice","Salad","Veg Raita","Fryums","Gulab Jamun"
+        ]
+    },
 
-                snacksItems: [
-                    { name: "Samosa", img: "https://www.funfoodfrolic.com/wp-content/uploads/2013/11/Moong-Dal-Samosa-2.jpg" }
-       
-                ],
+    "Tuesday": {
+        breakfastItems: [
+            {name:"Aloo Pyaz Paratha",img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM6Bap-2nMlhnMWWoqNQK-KFXigS3oUM1Qq3c3i8ANBr1Z80quT5uSRbOZ&s=10"},
+            {name:"Semayi Upma",img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSf_-whhmmdYes3-t5tXY231UJSfG7qcMqBfkwktk6rzra_Dnf4a-MkRc&s=10"}
+        ],
+        snacksItems: [
+            {name:"Cutlet",img:"https://www.indianhealthyrecipes.com/wp-content/uploads/2023/06/cutlet-recipe-veg-cutlet.jpg"}
+        ],
+        lunch: [
+            "Besan Kadhi Pakora","Kurkuri Bhindi","Palak Dal","Chapati",
+            "Steamed Rice","Salad","Roasted Papad","Curd"
+        ],
+        dinner: [
+            "Chole Masala","Aloo Patta Gobhi","Dal Fry","Steamed Rice",
+            "Salad","Curd","Roasted Papad"
+        ]
+    },
 
-                lunch: [
-                    "Paneer butter masala",
-                    "Veg Tawa Dry",
-                    "Dal fry",
-                    "Chapati",
-                    "jeera rice",
-                    "Salad",
-                    "Roasted Papad",
-                    "Curd",
-	            "Butter Chicken"
-                ],
+    "Wednesday": {
+        breakfastItems: [
+            {name:"Whole Moong Dal Chilla",img:"https://www.kuchpakrahahai.in/wp-content/uploads/2016/06/Green-moong-dal-chilla.jpg"},
+            {name:"Idli",img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1iYvtHLfHevjHzDJIKfW_qr1i4i7-hoYKKevs-hFsaVUgyR4cvfgOyDU&s=10"}
+        ],
+        snacksItems: [
+            {name:"Mix Bhajia",img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI9hRdVMIiVe0PC_ZeYWNPKuHx0HbE0AshvyfkTJRgqSU4R-P4se5OZjY&s=10"}
+        ],
+        lunch: [
+            "Aloo Matar Gravy","Coconut Beans Dry","Arhar Dal Tadka",
+            "Chapati","Steamed Rice","Paneer Biryani","Salad",
+            "Roasted Papad","Veg Raita","Chicken Biryani"
+        ],
+        dinner: [
+            "Kofta Masala","Capsicum Masala","Chapati","Arhar Dal Tadka",
+            "Lemon Rice","Salad","Curd","Roasted Papad","Payasam"
+        ]
+    },
 
-                dinner: [
-                    "Soyabean aloo gravy",
-                    "Matar Gobi dry",
-                    "Chapati",
-                    "Masoor Dal",
-                    "Steamed Rice",
-                    "Salad",
-                    "veg raita",
-                    "fryums",
-                    "Gulab Jamun"
-                ]
-            },
+    "Thursday": {
+        breakfastItems: [
+            {name:"Veg Upma",img:"https://d1uz88p17r663j.cloudfront.net/original/ba32df908435796279e3d79f0d5fbdc1_Rava_Upma_-_Twist.jpg"},
+            {name:"Onion Tomato Uttapam",img:"https://i0.wp.com/chitrasfoodbook.com/wp-content/uploads/2013/05/ONION-TOMATO-UTHAPPAM_thumb-1.jpg?resize=442%2C604&ssl=1"}
+        ],
+        snacksItems: [
+            {name:"Pav Bhaji",img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfuc5l2M6lU-7xR5YkPVfo0byWWq_hH1nCaAqnCcrENDZZzVPpU6h81dc&s=10"}
+        ],
+        lunch: [
+            "Black Chana Sabji","Kundru Dry","Chapati","Mix Dal",
+            "Jeera Rice","Salad","Roasted Papad","Curd"
+        ],
+        dinner: [
+            "Kadhai Paneer","Aloo Methi Sag","Chapati","Arhar Dal Tadka",
+            "Steamed Rice","Veg Biryani","Salad","Raita",
+            "Roasted Papad","Chicken Kosha","Ice Cream"
+        ]
+    },
 
-            "Tuesday": {
-                breakfastItems: [
-                    { name: "Aloo Pyaz Paratha", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM6Bap-2nMlhnMWWoqNQK-KFXigS3oUM1Qq3c3i8ANBr1Z80quT5uSRbOZ&s=10" },
-                    { name: "Semayi Upma", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSf_-whhmmdYes3-t5tXY231UJSfG7qcMqBfkwktk6rzra_Dnf4a-MkRc&s=10" }
-                ],
+    "Friday": {
+        breakfastItems: [
+            {name:"Aloo Chole Puri",img:"https://www.funfoodfrolic.com/wp-content/uploads/2015/09/Onion_and_Tomato_Uttapam_Recipe-683x1024.jpg"},
+            {name:"Poha Sev",img:"https://www.funfoodfrolic.com/wp-content/uploads/2024/07/Indori-Poha-1.jpg"}
+        ],
+        snacksItems: [
+            {name:"Veg Hakka Noodles",img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrF3MRlNahuUnEcEQ4sHHQVGueg9WlWbmD0bkPUWy_fZttoT9gqZeqL84&s=10"}
+        ],
+        lunch: [
+            "Soyabean Masala","Aloo Gajar Matar","Chapati","Dal Makhani",
+            "Steamed Rice","Lemon Rice","Salad","Fryums","Curd"
+        ],
+        dinner: [
+            "Paneer Peshawari","Aloo Parwal","Chapati","Chana Dal Tadka",
+            "Steamed Rice","Salad","Boondi Raita","Fryums",
+            "Fish Curry","Semiya Kheer"
+        ]
+    },
 
-                snacksItems: [
-                    { name: "Cutlet", img: "https://www.indianhealthyrecipes.com/wp-content/uploads/2023/06/cutlet-recipe-veg-cutlet.jpg" }
-                    
-                ],
+    "Saturday": {
+        breakfastItems: [
+            {name:"Aloo Paneer Paratha",img:"https://www.funfoodfrolic.com/wp-content/uploads/2020/09/Sprout-Salad-1.jpg"},
+            {name:"Misal Pav",img:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ648OQIwZ6ELAh5n31kIXpGq144yqDO4xMRuA2fZIchZ0Ij-tBw-xbuYc&s=10"}
+        ],
+        snacksItems: [
+            {name:"Dahi Vada",img:"https://static.toiimg.com/thumb/55432577.cms?imgsize=240828&width=800&height=800"}
+        ],
+        lunch: [
+            "Amritsari Chole","Aloo Bhujia","Puri","Arhar Dal Tadka",
+            "Jeera Rice","Salad","Fryums","Curd"
+        ],
+        dinner: [
+            "Veg Manchurian Gravy","Mix Veg (<20% Aloo)","Chapati",
+            "Dal Fry","Steamed Rice","Fried Rice","Salad","Curd",
+            "Roasted Papad","Shahi Tukda"
+        ]
+    },
 
-                lunch: [
-                    "Besan kadhi pakora",
-                    "Kurkuri bhindi",
-                    "Palak Dal",
-                    "Chapati",
-                    "Steamed Rice",
-                    "Salad",
-                    "Roasted Papad",
-                    "Curd"
-                ],
-
-                dinner: [
-                    "Chole masala",
-                    "aloo patta gobhi",
-                    "Dal Fry",
-                    "Steam Rice",
-                    "Salad",
-                    "Curd",
-                    "roasted papad"
-                ]
-            },
-
-            "Wednesday": {
-                breakfastItems: [
-                    { name: "Whole Moong Dal Chilla", img: "https://www.kuchpakrahahai.in/wp-content/uploads/2016/06/Green-moong-dal-chilla.jpg" },
-                    { name: "Idli", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1iYvtHLfHevjHzDJIKfW_qr1i4i7-hoYKKevs-hFsaVUgyR4cvfgOyDU&s=10" }
-                ],
-
-                snacksItems: [
-                    { name: "Mix bhajia", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI9hRdVMIiVe0PC_ZeYWNPKuHx0HbE0AshvyfkTJRgqSU4R-P4se5OZjY&s=10" }
-              
-                ],
-
-                lunch: [
-                    "Aloo matar gravy",
-                    "coconut beans dry",
-                    "arhar dal tadka",
-                    "Chapati",
-                    "Steamed Rice",
-                    "Paneer Biryani",
-                    "Salad",
-                    "Roasted Papad",
-                    "Veg Raita",
-                    "Chicken Biryani"
-                ],
-
-                dinner: [
-                    "kofta Masala",
-                    "capscium masala",
-                    "Chapati",
-                    "Arhar Dal Tadka",
-                    "lemon rice",
-                    "Salad",
-                    "Curd",
-                    "Roasted Papad",
-                    "Payasum"
-                ]
-            },
-
-            "Thursday": {
-                breakfastItems: [
-                    { name: "Veg Upma", img: "https://d1uz88p17r663j.cloudfront.net/original/ba32df908435796279e3d79f0d5fbdc1_Rava_Upma_-_Twist.jpg" },
-                    { name: "Onion tomato uttapam", img: "https://i0.wp.com/chitrasfoodbook.com/wp-content/uploads/2013/05/ONION-TOMATO-UTHAPPAM_thumb-1.jpg?resize=442%2C604&ssl=1" }
-                ],
-
-                snacksItems: [
-                    { name: "PAV BHAJI", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfuc5l2M6lU-7xR5YkPVfo0byWWq_hH1nCaAqnCcrENDZZzVPpU6h81dc&s=10" }
-                    
-                ],
-
-                lunch: [
-                    "Black chana sabji",
-                    "Kundru dry",
-                    "Chapati",
-                    " Mix Dal",
-                    "Jeera Rice",
-                    "Salad",
-                    "Roasted Papad",
-                    "Curd"
-                ],
-
-                dinner: [
-                    "kadhai paneer",
-                    "aloo methi sag",
-                    "Chapati",
-                    "arhar dal tadka",
-                    "Steam Rice",
-                    "veg biryani",
-                    "Salad",
-                    "Raita",
-                    "Roasted Papad",
-                    "Chicken kosha",
-                    "Ice-cream"
-                ]
-            },
-
-            "Friday": {
-                breakfastItems: [
-                    { name: "aloo chole puri", img: "https://www.funfoodfrolic.com/wp-content/uploads/2015/09/Onion_and_Tomato_Uttapam_Recipe-683x1024.jpg" },
-                    { name: "poha sev", img: "https://www.funfoodfrolic.com/wp-content/uploads/2024/07/Indori-Poha-1.jpg" }
-
-                ],
-
-                snacksItems: [
-                    { name: "Veg hakka noodles", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrF3MRlNahuUnEcEQ4sHHQVGueg9WlWbmD0bkPUWy_fZttoT9gqZeqL84&s=10" }
-                    
-                ],
-
-                lunch: [
-                    "Soyabean Masala",
-                    "aloo gajar matar",
-                    "Chapati",
-                    "dal makhani",
-                    "Steam Rice",
-                    "lemon rice",
-                    "Salad",
-                    "Fryums",
-                    "Curd"
-                ],
-
-                dinner: [
-                    "Paneer peshawari",
-                    "Aloo parwal",
-                    "Chapati",
-                    "chana dal tadka",
-                    "Steamed Rice",
-                    "Salad",
-                    "Boondi Raita",
-                    "fryums",
-                    "Fish Curry",
-                    "Semiya kheer"
-                ]
-            },
-
-            "Saturday": {
-                breakfastItems: [
-                    { name: "Aloo paneer paratha", img: "https://www.funfoodfrolic.com/wp-content/uploads/2020/09/Sprout-Salad-1.jpg" },
-                    { name: "Misal pav", img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ648OQIwZ6ELAh5n31kIXpGq144yqDO4xMRuA2fZIchZ0Ij-tBw-xbuYc&s=10" }
-                ],
-
-                snacksItems: [
-                    { name: "Dahi vada", img: "https://static.toiimg.com/thumb/55432577.cms?imgsize=240828&width=800&height=800" }
-                    
-                ],
-
-                lunch: [
-                    "Amritsari Chole",
-                    "aloo bhujia",
-                    "Puri",
-                    "arhar dal tadka",
-                    "Jeera rice",
-                    "Salad",
-                    "fryums",
-                    "curd"
-                   
-                ],
-
-                dinner: [
-                    "Veg manchurian gravy",
-                    "Mix veg(<20% aloo)",
-                    "Chapati",
-                    "Dal Fry",
-                    "Steamed Rice",
-                    "Fried Rice",
-                    "Salad",
-                    "Curd",
-                    "Roasted Papad"
-                    "Shahi Tukda"
-                ]
-            },
-
-            "Sunday": {
-                breakfastItems: [
-                    { name: "Dosa(variety)", img: "https://www.indianhealthyrecipes.com/wp-content/uploads/2016/09/dosa-recipes.jpg" }
-                    
-                ],
-
-                snacksItems: [
-                    { name: "Dahi kachori", img: "https://i.pinimg.com/736x/ee/b7/32/eeb7327fa5b82cb8edc332ad7dae37dc.jpg" }
-                    
-                ],
-
-                lunch: [
-                    "Rajma Gravy Sabji",
-                    "Cabbage Peas Dry",
-                    "Chapati",
-                    "Dal Fry",
-                    "Steam Rice",
-                    "Salad",
-                    "Roasted Papad",
-                    "chaas"
-                ],
-
-                dinner: [
-                    "Mushroom Matar masala",
-                    "kaddu kabuli chana dry",
-                    "Chapati/rice",
-                    "arhar dal tadka",
-                    "Steam Rice",
-                    "Salad",
-                    "Curd",
-                    "Fryums",
-                    "Egg Curry",
-                    "fruit bowl"
-
-                ],
-            }
-        };
+    "Sunday": {
+        breakfastItems: [
+            {name:"Dosa (Variety)",img:"https://www.indianhealthyrecipes.com/wp-content/uploads/2016/09/dosa-recipes.jpg"}
+        ],
+        snacksItems: [
+            {name:"Dahi Kachori",img:"https://i.pinimg.com/736x/ee/b7/32/eeb7327fa5b82cb8edc332ad7dae37dc.jpg"}
+        ],
+        lunch: [
+            "Rajma Gravy Sabji","Cabbage Peas Dry","Chapati","Dal Fry",
+            "Steamed Rice","Salad","Roasted Papad","Chaas"
+        ],
+        dinner: [
+            "Mushroom Matar Masala","Kaddu Kabuli Chana Dry",
+            "Chapati / Rice","Arhar Dal Tadka","Steamed Rice",
+            "Salad","Curd","Fryums","Egg Curry","Fruit Bowl"
+        ]
+    }
+};
         function getCurrentDayName() {
             const days = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
             const today = new Date();
